@@ -2,26 +2,63 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>New Tab</title>
-  <link rel="stylesheet" href="app.css" />
+  <title>专业技术人员学习新干线自动学习小插件</title>
+  <style>
+    *,
+    *::before,
+    *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    /* normalize css ends here */
+
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Open Sans', 'Helvetica Neue', sans-serif;
+      background-image: linear-gradient(to right, #EC6EAD, #3494E6);
+      -webkit-font-smoothing: antialiased;
+      color: #fff;
+      min-height: 600px;
+      min-width: 600px;
+      text-shadow: 0 0 25px rgba(0, 0, 0, 0.3);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .row {
+      padding: 10px;
+      margin: 10px;
+      border: 1px solid #ddd;
+    }
+
+    .row-1, .row-2 {
+      flex: 0 0 auto;
+    }
+
+    .row-3 {
+      flex: 1;
+      overflow: auto;
+    }
+
+    .inner_box{
+      display: flex;
+      flex-direction: row;
+      gap: 10px;
+    }
+
+  </style>
+  <script type="text/javascript" src="./app.js">
+  </script>
 </head>
-<body>
-  <div class="container">
-    <p id="day" class="day"></p>
-    <div id="clock" class="clock"></div>
-
-    <hr class="divider" />
-
-    <p class="title">Chrome Extension is Ready!</p>
-    <p class="subtitle">Start by updating <code>index.html</code></p>
+<body class="container">
+  <div class="row row-1 inner_box">
+    <button id="btnComboId">获取当前组合信息</button>
+    <input id="txtComboName">
+    <input id="txtComboId">
   </div>
-  <script src="app.js"></script>
-
-  <!--
-    This HTML file is a template for overriding pages like New Tab, Bookmarks, or History page.
-
-    To begin the development, run `npm run watch`.
-    To create a production bundle, use `npm run build`.
-  -->
+  <button class="row row-2" id="btnCookie">获取登录用户的cookie</button>
+  <textarea class="row row-3" id="tbCookie"></textarea>
 </body>
 </html>

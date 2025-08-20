@@ -9,7 +9,7 @@ const PATHS = require('./paths');
 const config = merge(common, {
   entry: {
     app: PATHS.src + '/app.js',
-    background: PATHS.src + '/background.js',
+    background: PATHS.src + '/background.js'
   },
 });
 
